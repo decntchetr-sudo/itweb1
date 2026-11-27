@@ -1,0 +1,6 @@
+{
+  "name": "AegisNode — Virtual IT Support",
+  "description": "Interactive 3D scrollytelling landing page for solo Virtual IT Support serving small businesses at 10% of traditional agency cost.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
